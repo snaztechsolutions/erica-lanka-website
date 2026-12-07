@@ -1,0 +1,8 @@
+# Netlify redirects (Hostpoint/Apache uses .htaccess instead)
+/follow      /follow/   301
+/links       /follow/   302
+/links/      /follow/   302
+/social      /follow/   302
+/social/     /follow/   302
+/qr          /follow/   302
+/qr/         /follow/   302
